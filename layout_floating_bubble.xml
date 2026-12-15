@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/bubbleIcon"
+        android:layout_width="54dp"
+        android:layout_height="54dp"
+        android:background="@drawable/bg_floating_bubble"
+        android:contentDescription="VoiceMorph Bubble"
+        android:padding="12dp"
+        android:src="@drawable/ic_mic" />
+
+    <LinearLayout
+        android:id="@+id/panelContainer"
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_floating_panel"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvFloatTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VoiceMorph AI"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvFloatStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="8dp"
+            android:text="Pitch: +0.0 st | Formant: 1.00x"
+            android:textColor="#D0BCFF"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnFloatMaleToFemale"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:text="Nam -> Nữ"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnFloatFemaleToMale"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginTop="4dp"
+            android:text="Nữ -> Nam"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnFloatOriginal"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginTop="4dp"
+            android:text="Giọng gốc"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnFloatToggleLive"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginTop="6dp"
+            android:text="Bật Live Mic -> Loa"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnFloatRecordPlay"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginTop="4dp"
+            android:text="Thu âm &amp; Phát lại"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCollapsePanel"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:text="Thu gọn"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btnFloatStopService"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:text="Tắt hẳn"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</FrameLayout>
